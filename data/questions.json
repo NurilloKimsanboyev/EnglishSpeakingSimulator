@@ -1,0 +1,916 @@
+{
+ "p11": [
+  "Where are you from, and what do you like most about your hometown?",
+  "Do you live in a house or an apartment? What is it like?",
+  "What do you usually do at the weekend?",
+  "Do you prefer studying in the morning or in the evening? Why?",
+  "What kind of music do you usually listen to?",
+  "How often do you use public transport?",
+  "What is your favourite season of the year, and why?",
+  "Do you enjoy cooking? What dishes can you cook?",
+  "Who is the person you spend the most time with?",
+  "What did you do last summer?",
+  "How do you usually spend your free time?",
+  "Do you like reading books? What was the last book you read?",
+  "What sports do you like to watch or play?",
+  "How much time do you spend on your phone every day?",
+  "What is your favourite dish in Uzbek cuisine, and why?",
+  "Do you prefer shopping online or in shops? Why?",
+  "Which subject did you enjoy most at school?",
+  "Have you ever travelled to another country? Where did you go?",
+  "What do you do to relax after a long day?",
+  "Do you like going to the cinema? Why or why not?",
+  "How do you usually celebrate your birthday?",
+  "What kind of weather do you like most?",
+  "Do you have any pets? Would you like to have one?",
+  "What is your dream job, and why?",
+  "How do you usually get to your school or workplace?",
+  "What languages can you speak?",
+  "Why are you learning English?",
+  "Do you prefer spending time alone or with friends?",
+  "What is the most interesting place you have visited in Uzbekistan?",
+  "How often do you visit your relatives?",
+  "Which apps do you use most often?",
+  "Do you like taking photos? What do you usually photograph?",
+  "What do you usually have for breakfast?",
+  "Do you prefer tea or coffee? Why?",
+  "What was your favourite toy when you were a child?",
+  "What do you do to keep fit and healthy?",
+  "Do you like watching films in English?",
+  "How does your family celebrate Navruz?",
+  "Would you prefer to live in a city or in the countryside?",
+  "What do you like to do in the evenings?",
+  "Have you ever learned to play a musical instrument?",
+  "Who is your best friend, and how did you meet?",
+  "Do you like getting up early? Why or why not?",
+  "What kind of clothes do you usually wear?",
+  "Do you prefer hot weather or cold weather?",
+  "What new skill would you like to learn in the future?",
+  "How do you usually spend your summer holidays?",
+  "How often do you read the news, and where do you read it?",
+  "What is something you are really good at?",
+  "What makes you happy?",
+  "Which social media platform do you use most, and why?",
+  "What is your favourite place in your home?",
+  "Do you enjoy visiting museums?",
+  "What do you usually do on public holidays?",
+  "How important is the internet in your daily life?",
+  "Do you prefer handwriting or typing? Why?",
+  "What did you do yesterday evening?",
+  "Do you like to plan your day, or are you more spontaneous?",
+  "What games did you play when you were a child?",
+  "What is the best gift you have ever received?"
+ ],
+ "p12": [
+  {
+   "a": {
+    "caption": "Life in a big city",
+    "search": "Tashkent city street",
+    "emoji": "🏙️🚇🏢"
+   },
+   "b": {
+    "caption": "Life in a village",
+    "search": "Uzbekistan village",
+    "emoji": "🏡🐄🌾"
+   },
+   "questions": [
+    "Describe these two pictures. What are the main differences between living in these two places?",
+    "Which of these places would you prefer to live in, and why?",
+    "Why do many young people move from villages to cities?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Studying in a classroom",
+    "search": "students classroom lesson",
+    "emoji": "🏫📚✏️"
+   },
+   "b": {
+    "caption": "Studying online at home",
+    "search": "student laptop studying",
+    "emoji": "💻🎧🏠"
+   },
+   "questions": [
+    "Compare these two ways of studying.",
+    "Which way of studying is more effective for you? Why?",
+    "How might education change in the next ten years?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Eating fast food",
+    "search": "hamburger french fries",
+    "emoji": "🍔🍟🥤"
+   },
+   "b": {
+    "caption": "A home-cooked meal",
+    "search": "family dinner table food",
+    "emoji": "🍲🥗🫓"
+   },
+   "questions": [
+    "Describe the two pictures and say how these meals are different.",
+    "How often do you eat fast food?",
+    "Why is fast food so popular among young people?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Travelling by plane",
+    "search": "airplane cabin passengers",
+    "emoji": "✈️🧳☁️"
+   },
+   "b": {
+    "caption": "Travelling by train",
+    "search": "Afrosiyob train",
+    "emoji": "🚆🌄🪟"
+   },
+   "questions": [
+    "Compare these two ways of travelling.",
+    "Which way of travelling do you prefer, and why?",
+    "How does transport affect the environment?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Reading a paper book",
+    "search": "woman reading book",
+    "emoji": "📖☕🪑"
+   },
+   "b": {
+    "caption": "Reading an e-book",
+    "search": "e-book reader reading",
+    "emoji": "📱🔋🛋️"
+   },
+   "questions": [
+    "What are the differences between these two ways of reading?",
+    "Do you prefer paper books or e-books? Why?",
+    "Do you think paper books will disappear in the future?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Playing a team sport",
+    "search": "youth football match",
+    "emoji": "⚽👟🏟️"
+   },
+   "b": {
+    "caption": "Doing an individual sport",
+    "search": "tennis player serve",
+    "emoji": "🏊🎾🏸"
+   },
+   "questions": [
+    "Compare team sports and individual sports shown in the pictures.",
+    "Which kind of sport do you prefer to do?",
+    "What can children learn from doing sports?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Shopping at a bazaar",
+    "search": "Chorsu bazaar",
+    "emoji": "🧺🍉🥕"
+   },
+   "b": {
+    "caption": "Shopping at a supermarket",
+    "search": "supermarket shopping cart",
+    "emoji": "🛒🏬🧾"
+   },
+   "questions": [
+    "Describe the two pictures and compare these places to shop.",
+    "Where does your family usually buy food?",
+    "Why do traditional bazaars remain popular in Uzbekistan?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Working in an office",
+    "search": "office workers computers",
+    "emoji": "🏢👔💼"
+   },
+   "b": {
+    "caption": "Working from home",
+    "search": "working from home laptop",
+    "emoji": "🏠💻🐈"
+   },
+   "questions": [
+    "Compare working in an office and working from home.",
+    "Which would you prefer in the future, and why?",
+    "What are the main challenges of working from home?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "A holiday at the beach",
+    "search": "beach tourists sea",
+    "emoji": "🏖️🌊☀️"
+   },
+   "b": {
+    "caption": "A holiday in the mountains",
+    "search": "Chimgan mountains",
+    "emoji": "🏔️🥾🌲"
+   },
+   "questions": [
+    "Compare these two kinds of holidays.",
+    "Which holiday would you choose, and why?",
+    "Why do people need holidays?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "A large family",
+    "search": "large family portrait",
+    "emoji": "👨‍👩‍👧‍👦👵👴"
+   },
+   "b": {
+    "caption": "A small family",
+    "search": "mother and son portrait",
+    "emoji": "👩‍👦🏠"
+   },
+   "questions": [
+    "Describe the two families and say how they are different.",
+    "What are the advantages of growing up in a large family?",
+    "Why are families becoming smaller in many countries?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Children playing outside",
+    "search": "children playing playground",
+    "emoji": "🧒🌳⚽"
+   },
+   "b": {
+    "caption": "Children playing video games",
+    "search": "children playing video games",
+    "emoji": "🎮📺🛋️"
+   },
+   "questions": [
+    "Compare the activities in these two pictures.",
+    "How did you spend your free time as a child?",
+    "Should parents limit children's screen time? Why?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Cooking at home",
+    "search": "woman cooking kitchen",
+    "emoji": "👩‍🍳🥘🔥"
+   },
+   "b": {
+    "caption": "Eating at a restaurant",
+    "search": "people dining restaurant",
+    "emoji": "🍽️🕯️🍷"
+   },
+   "questions": [
+    "What are the differences between these two situations?",
+    "How often do you eat out?",
+    "Is eating out becoming too expensive for ordinary families?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Getting around by car",
+    "search": "traffic jam city cars",
+    "emoji": "🚗🛣️🚦"
+   },
+   "b": {
+    "caption": "Getting around by bicycle",
+    "search": "cyclists bicycle lane city",
+    "emoji": "🚲🌳🛤️"
+   },
+   "questions": [
+    "Compare these two ways of getting around a city.",
+    "How do you usually travel around your town?",
+    "What could cities do to encourage people to cycle?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Going to a concert",
+    "search": "concert crowd stage",
+    "emoji": "🎤🎸🎶"
+   },
+   "b": {
+    "caption": "Visiting a museum",
+    "search": "museum visitors exhibition",
+    "emoji": "🏛️🖼️🏺"
+   },
+   "questions": [
+    "Compare these two ways of spending free time.",
+    "Which would you rather do at the weekend, and why?",
+    "Why is culture important for young people?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Writing a letter by hand",
+    "search": "handwriting letter pen",
+    "emoji": "✉️🖋️📜"
+   },
+   "b": {
+    "caption": "Sending a text message",
+    "search": "texting smartphone hands",
+    "emoji": "📱💬⚡"
+   },
+   "questions": [
+    "Compare these two ways of communicating.",
+    "When did you last write something by hand?",
+    "How has technology changed the way people communicate?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Training at a gym",
+    "search": "gym weight training",
+    "emoji": "🏋️💪🪞"
+   },
+   "b": {
+    "caption": "Jogging in a park",
+    "search": "jogging park runner",
+    "emoji": "🏃🌳🌅"
+   },
+   "questions": [
+    "Compare these two ways of keeping fit.",
+    "Which one suits you better, and why?",
+    "Why do some people find it hard to exercise regularly?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "An old historic building",
+    "search": "Registan Samarkand",
+    "emoji": "🕌🧱🌙"
+   },
+   "b": {
+    "caption": "A modern skyscraper",
+    "search": "skyscraper glass modern",
+    "emoji": "🏙️🪟🏗️"
+   },
+   "questions": [
+    "Describe these two buildings and compare them.",
+    "Which kind of architecture do you like more?",
+    "Should old buildings be protected or replaced with new ones?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Watching a film at the cinema",
+    "search": "cinema audience movie theater",
+    "emoji": "🎬🍿🎟️"
+   },
+   "b": {
+    "caption": "Watching a film at home",
+    "search": "family watching television",
+    "emoji": "🛋️📺🧃"
+   },
+   "questions": [
+    "Compare these two ways of watching films.",
+    "Which do you prefer, and why?",
+    "How have streaming services changed the film industry?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Paying with cash",
+    "search": "paying cash banknotes",
+    "emoji": "💵🪙👛"
+   },
+   "b": {
+    "caption": "Paying by card or phone",
+    "search": "contactless payment card terminal",
+    "emoji": "💳📲✅"
+   },
+   "questions": [
+    "Compare these two ways of paying.",
+    "How do you usually pay for things?",
+    "Do you think cash will disappear in the future?"
+   ]
+  },
+  {
+   "a": {
+    "caption": "Learning with a teacher",
+    "search": "teacher students blackboard",
+    "emoji": "👨‍🏫📚🗣️"
+   },
+   "b": {
+    "caption": "Learning with an AI app",
+    "search": "student tablet learning",
+    "emoji": "🤖📱🎧"
+   },
+   "questions": [
+    "Compare these two ways of learning a language.",
+    "Have you ever used artificial intelligence to study?",
+    "Can artificial intelligence replace teachers? Why or why not?"
+   ]
+  }
+ ],
+ "p2": [
+  {
+   "caption": "An elderly man learning to use a smartphone",
+   "search": "elderly man smartphone",
+   "emoji": "👴📱🤔",
+   "questions": [
+    "Tell me about a time when you taught someone something new.",
+    "How did you feel while you were teaching them?",
+    "Why do many older people find new technology difficult?"
+   ]
+  },
+  {
+   "caption": "A student on graduation day",
+   "search": "graduation ceremony students",
+   "emoji": "🎓🎉👏",
+   "questions": [
+    "Describe an important achievement in your life.",
+    "Who helped you to achieve it?",
+    "Why is it important to celebrate success?"
+   ]
+  },
+  {
+   "caption": "Volunteers cleaning a park",
+   "search": "volunteers litter cleanup",
+   "emoji": "🌳🧤🗑️",
+   "questions": [
+    "Tell me about a time when you helped your community.",
+    "What exactly did you do?",
+    "Why should young people do volunteer work?"
+   ]
+  },
+  {
+   "caption": "A young traveller at an airport",
+   "search": "traveler backpack airport",
+   "emoji": "✈️🗺️🎒",
+   "questions": [
+    "Describe a trip that you remember well.",
+    "Who did you go with and what did you do there?",
+    "How can travelling change a person?"
+   ]
+  },
+  {
+   "caption": "A student studying late at night",
+   "search": "student studying night lamp",
+   "emoji": "📚🌙💡",
+   "questions": [
+    "Describe a time when you had to prepare for an important exam.",
+    "How did you prepare for it?",
+    "What is the best way to deal with exam stress?"
+   ]
+  },
+  {
+   "caption": "Giving a present to a grandmother",
+   "search": "grandmother gift grandchild",
+   "emoji": "🎁👵💐",
+   "questions": [
+    "Describe a special gift you gave to someone.",
+    "Why did you choose that gift?",
+    "Why do people give gifts to each other?"
+   ]
+  },
+  {
+   "caption": "A family eating plov together",
+   "search": "Uzbek plov",
+   "emoji": "🍚👨‍👩‍👧‍👦🫖",
+   "questions": [
+    "Describe a family tradition that you enjoy.",
+    "When and how does it happen?",
+    "Why are traditions important for families?"
+   ]
+  },
+  {
+   "caption": "A boy walking his dog",
+   "search": "boy walking dog",
+   "emoji": "🐕🏞️🦮",
+   "questions": [
+    "Describe an animal that is important to you.",
+    "What is special about it?",
+    "Why do so many people keep pets?"
+   ]
+  },
+  {
+   "caption": "A teenager using an AI assistant",
+   "search": "teenager using laptop",
+   "emoji": "🧑‍💻🤖💬",
+   "questions": [
+    "Describe a piece of technology you use every day.",
+    "How does it help you?",
+    "What are the dangers of depending too much on technology?"
+   ]
+  },
+  {
+   "caption": "Fans celebrating a football victory",
+   "search": "football fans celebrating",
+   "emoji": "🏟️⚽🏆",
+   "questions": [
+    "Describe a sports event you watched.",
+    "Who were you with, and how did you feel?",
+    "Why do sports bring people together?"
+   ]
+  },
+  {
+   "caption": "A teacher helping a student",
+   "search": "teacher helping student",
+   "emoji": "👩‍🏫📖✍️",
+   "questions": [
+    "Describe a teacher who influenced you.",
+    "What did you learn from this person?",
+    "What qualities make a good teacher?"
+   ]
+  },
+  {
+   "caption": "A new building under construction",
+   "search": "building construction crane",
+   "emoji": "🏗️🏙️🚧",
+   "questions": [
+    "Describe a change that has happened in your town or city.",
+    "Do you think this change was positive? Why?",
+    "How do you think your city will look in twenty years?"
+   ]
+  },
+  {
+   "caption": "A young person sitting alone with a phone",
+   "search": "man alone smartphone bench",
+   "emoji": "📱😔🪑",
+   "questions": [
+    "Describe a time when you felt lonely or bored.",
+    "What did you do about it?",
+    "Does social media make people more lonely?"
+   ]
+  },
+  {
+   "caption": "A student giving a presentation",
+   "search": "student giving presentation",
+   "emoji": "🎤👥📊",
+   "questions": [
+    "Describe a time when you spoke in front of many people.",
+    "How did you prepare for it?",
+    "Why are many people afraid of public speaking?"
+   ]
+  },
+  {
+   "caption": "People planting trees",
+   "search": "tree planting volunteers",
+   "emoji": "🌱🪴🌍",
+   "questions": [
+    "Describe something you do to protect the environment.",
+    "Why do you do it?",
+    "What should governments do about climate change?"
+   ]
+  },
+  {
+   "caption": "A job interview",
+   "search": "job interview",
+   "emoji": "💼🤝🧑‍💼",
+   "questions": [
+    "Describe a job you would like to do in the future.",
+    "What skills do you need for this job?",
+    "Which is more important: a high salary or job satisfaction?"
+   ]
+  },
+  {
+   "caption": "A woman painting a picture",
+   "search": "woman painting easel",
+   "emoji": "🎨🖌️🖼️",
+   "questions": [
+    "Describe a hobby you would like to start.",
+    "Why does it interest you?",
+    "How can hobbies help people in their lives?"
+   ]
+  },
+  {
+   "caption": "A shopper carrying many bags",
+   "search": "woman shopping bags",
+   "emoji": "🛍️💸🧾",
+   "questions": [
+    "Describe something expensive that you bought.",
+    "Was it worth the money? Why or why not?",
+    "Why do some people spend more money than they can afford?"
+   ]
+  },
+  {
+   "caption": "A doctor talking to a patient",
+   "search": "doctor patient consultation",
+   "emoji": "🏥👩‍⚕️🩺",
+   "questions": [
+    "Describe a time when you or someone you know was ill.",
+    "Who helped and how?",
+    "What can people do to stay healthy?"
+   ]
+  },
+  {
+   "caption": "Friends at a birthday party",
+   "search": "birthday party cake friends",
+   "emoji": "🎂🧑‍🤝‍🧑🎈",
+   "questions": [
+    "Describe a celebration you really enjoyed.",
+    "What made it special?",
+    "Are big celebrations, such as expensive weddings, a waste of money?"
+   ]
+  },
+  {
+   "caption": "A runner crossing the finish line",
+   "search": "marathon finish line runner",
+   "emoji": "🏃‍♀️🏅🏁",
+   "questions": [
+    "Describe a goal you worked hard to achieve.",
+    "What problems did you face?",
+    "Why do some people give up on their goals?"
+   ]
+  },
+  {
+   "caption": "A man watching the news",
+   "search": "man watching television",
+   "emoji": "📺📰🗞️",
+   "questions": [
+    "Describe a piece of news that surprised you.",
+    "How did you find out about it?",
+    "Can we trust everything we see online? Why or why not?"
+   ]
+  }
+ ],
+ "p3": [
+  {
+   "topic": "Social media does more harm than good.",
+   "for": [
+    "It spreads fake news very quickly",
+    "It is addictive and wastes time",
+    "It harms teenagers' mental health"
+   ],
+   "against": [
+    "It helps people stay in touch",
+    "It is useful for business and finding jobs",
+    "It gives quick access to information and education"
+   ]
+  },
+  {
+   "topic": "Students should wear school uniforms.",
+   "for": [
+    "Uniforms create equality among students",
+    "They save time and money every morning",
+    "They build discipline and school identity"
+   ],
+   "against": [
+    "They limit self-expression",
+    "They can be uncomfortable",
+    "Buying uniforms is an extra cost for families"
+   ]
+  },
+  {
+   "topic": "Artificial intelligence will create more jobs than it destroys.",
+   "for": [
+    "It creates completely new industries",
+    "It increases productivity and growth",
+    "It frees people from boring routine work"
+   ],
+   "against": [
+    "Automation replaces many workers",
+    "Retraining is slow and expensive",
+    "Most benefits go to big companies"
+   ]
+  },
+  {
+   "topic": "University education should be free for everyone.",
+   "for": [
+    "It gives equal opportunities to all",
+    "It produces a more skilled workforce",
+    "Graduates do not start life in debt"
+   ],
+   "against": [
+    "It is very expensive for the government",
+    "Quality may fall with too many students",
+    "Students may not value free education"
+   ]
+  },
+  {
+   "topic": "Children should start learning a foreign language at primary school.",
+   "for": [
+    "Young children learn languages more easily",
+    "It opens doors to future opportunities",
+    "It helps them understand other cultures"
+   ],
+   "against": [
+    "It can overload young pupils",
+    "They should master their native language first",
+    "There are not enough qualified teachers"
+   ]
+  },
+  {
+   "topic": "Living in a big city is better than living in the countryside.",
+   "for": [
+    "More jobs and higher salaries",
+    "Better hospitals, universities and services",
+    "More entertainment and culture"
+   ],
+   "against": [
+    "Air pollution and traffic",
+    "Housing is very expensive",
+    "Life is stressful and busy"
+   ]
+  },
+  {
+   "topic": "Homework should be banned in schools.",
+   "for": [
+    "Students need time to rest and play",
+    "Too much homework causes stress",
+    "Family time is also important"
+   ],
+   "against": [
+    "Homework reinforces what is learned in class",
+    "It teaches responsibility",
+    "It helps teachers check progress"
+   ]
+  },
+  {
+   "topic": "Online learning is as effective as face-to-face learning.",
+   "for": [
+    "Students can learn at their own pace",
+    "It saves time and travel costs",
+    "It gives access to top teachers anywhere"
+   ],
+   "against": [
+    "There is less interaction and motivation",
+    "Not everyone has a good internet connection",
+    "It is easier to get distracted at home"
+   ]
+  },
+  {
+   "topic": "Tourism brings more benefits than problems to a country.",
+   "for": [
+    "It creates jobs and income",
+    "It helps to protect historic sites",
+    "It promotes the country's culture worldwide"
+   ],
+   "against": [
+    "It can damage the environment",
+    "Prices rise for local people",
+    "Too many tourists can harm local traditions"
+   ]
+  },
+  {
+   "topic": "Mobile phones should be banned in classrooms.",
+   "for": [
+    "Phones distract students from lessons",
+    "They can be used for cheating",
+    "Students talk to each other more without phones"
+   ],
+   "against": [
+    "Phones are useful learning tools",
+    "Parents need to contact their children",
+    "Students should learn to use technology responsibly"
+   ]
+  },
+  {
+   "topic": "Young people should live with their parents until they get married.",
+   "for": [
+    "They save money",
+    "Families stay close and support each other",
+    "Parents can give advice and guidance"
+   ],
+   "against": [
+    "Living alone teaches independence",
+    "It gives young people more freedom",
+    "They learn to manage money and a home"
+   ]
+  },
+  {
+   "topic": "Professional athletes are paid too much.",
+   "for": [
+    "Doctors and teachers are more important to society",
+    "Huge salaries set bad values for young people",
+    "The money could support grassroots sport"
+   ],
+   "against": [
+    "Their careers are short and risky",
+    "They bring huge income to clubs and sponsors",
+    "Their salaries reflect rare talent and hard work"
+   ]
+  },
+  {
+   "topic": "Cars should be banned from city centres.",
+   "for": [
+    "Cleaner air and less noise",
+    "Streets become safer for pedestrians",
+    "It encourages public transport and cycling"
+   ],
+   "against": [
+    "Shops in the centre may lose customers",
+    "It is hard for elderly and disabled people",
+    "Public transport is not always good enough"
+   ]
+  },
+  {
+   "topic": "Every young person should do some volunteer work.",
+   "for": [
+    "It helps the community",
+    "It builds skills and experience for a CV",
+    "It teaches empathy and responsibility"
+   ],
+   "against": [
+    "Students are already busy with studies",
+    "Compulsory volunteering loses its meaning",
+    "Some young people need to earn money instead"
+   ]
+  },
+  {
+   "topic": "It is better to start your own business than to work for a company.",
+   "for": [
+    "You are your own boss",
+    "You can earn much more",
+    "You can follow your own ideas"
+   ],
+   "against": [
+    "It is financially risky",
+    "There is no stable salary",
+    "Working for a company gives security and training"
+   ]
+  },
+  {
+   "topic": "Video games are a waste of time.",
+   "for": [
+    "They can become addictive",
+    "Players spend less time outdoors",
+    "Some games are violent"
+   ],
+   "against": [
+    "Some games develop problem-solving skills",
+    "They help people relax",
+    "Gaming can be a career and a social activity"
+   ]
+  },
+  {
+   "topic": "Zoos should be closed.",
+   "for": [
+    "Animals suffer in small spaces",
+    "Wild animals belong in nature",
+    "People can learn about animals from documentaries"
+   ],
+   "against": [
+    "Zoos protect endangered species",
+    "They educate children",
+    "They support scientific research"
+   ]
+  },
+  {
+   "topic": "People should buy local products rather than imported ones.",
+   "for": [
+    "It supports local farmers and businesses",
+    "Local products are often fresher",
+    "Less transport means less pollution"
+   ],
+   "against": [
+    "Imported goods can be cheaper",
+    "They offer more choice and quality",
+    "Trade builds good international relations"
+   ]
+  },
+  {
+   "topic": "Children under fourteen should not have smartphones.",
+   "for": [
+    "Smartphones can harm sleep and concentration",
+    "Children may see harmful content online",
+    "They should spend more time playing and reading"
+   ],
+   "against": [
+    "Phones help parents keep children safe",
+    "Children need digital skills",
+    "They can be used for learning"
+   ]
+  },
+  {
+   "topic": "Working from home is better than working in an office.",
+   "for": [
+    "No time is wasted travelling",
+    "Employees have a better work-life balance",
+    "Companies save money on offices"
+   ],
+   "against": [
+    "Teamwork and communication suffer",
+    "It is hard to separate work and home",
+    "Some people feel isolated"
+   ]
+  },
+  {
+   "topic": "Fast food should be taxed more heavily.",
+   "for": [
+    "It would reduce obesity",
+    "The money could fund healthcare",
+    "People would choose healthier food"
+   ],
+   "against": [
+    "It hurts low-income families most",
+    "People have the right to choose",
+    "Education works better than taxes"
+   ]
+  },
+  {
+   "topic": "Space exploration is a waste of money.",
+   "for": [
+    "The money could solve problems on Earth",
+    "It benefits only a few rich countries",
+    "The results take too long to appear"
+   ],
+   "against": [
+    "It leads to new technologies",
+    "It inspires young people to study science",
+    "It may help humanity survive in the future"
+   ]
+  }
+ ]
+}
